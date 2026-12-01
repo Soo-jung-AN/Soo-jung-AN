@@ -10,15 +10,15 @@ This animation shows synthetic reflections from a discrete element model of the 
 
 ## How Mercury’s crust accommodates contraction
 
-![Cross section through a numerical model of contraction on Mercury](mercury-shortening.gif)
+![Three-dimensional view of distortion in the Victoria model at 52°N on Mercury](mercury-victoria-3d.gif)
 
-As Mercury cools, its crust must accommodate shortening. This cross section follows deformation through a coupled contraction model. I am interested in where shortening localizes at depth and how the resulting fault is expressed at the surface.
+As Mercury cools, its crust must accommodate shortening. This three-dimensional view of the Victoria model at 52°N follows shortening in the shallow particle layer and the underlying continuum. Color shows where distortion concentrates as shortening progresses. I am interested in where shortening localizes at depth and how the resulting fault is expressed at the surface.
 
 ## Fluid injection and phase change
 
-![Density evolution in an earlier nozzle-flow calculation](nozzle-density.gif)
+![CO₂ bubbles beneath water-wet and CO₂-wet walls, viewed from below](co2-wettability-3d.gif)
 
-An earlier nozzle-flow calculation shows how density evolves across a section of the flow. My current three-dimensional CO₂–water models follow pressure and temperature as fluid leaves the nozzle and enters a pore network. I examine how reservoir pressure and mineral wettability influence the phase state of the injected CO₂.
+At 3 MPa and 353.15 K, a CO₂ bubble stays compact beneath the water-wet wall and spreads along the CO₂-wet wall. The animation follows the same 100,000 model steps in both captive-bubble simulations. The teal surface marks a CO₂ volume fraction of 0.5. My current three-dimensional CO₂–water models follow pressure and temperature as fluid leaves the nozzle and enters a pore network. I examine how reservoir pressure and mineral wettability influence the phase state of the injected CO₂.
 
 ## Fault mechanics and strain analysis
 

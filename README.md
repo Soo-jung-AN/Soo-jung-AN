@@ -4,6 +4,14 @@ I am a computational geophysicist with a Ph.D. from Kangwon National University.
 
 ## From a deforming wedge to a seismic reflection
 
+![Three-dimensional DEM particle model of the Nankai wedge, colored by marker bed](nankai-particles-3d.gif)
+
+Color follows the marker beds as the wedge shortens. The initially layered particle assembly folds and thickens near the landward end.
+
+![Three-dimensional IG-FEM Hencky shear strain in the shortening Nankai wedge](nankai-igfem-shear-3d.gif)
+
+For the same model stages, IG-FEM maps particle displacements to the Hencky shear strain component <i>h</i><sub>xz</sub>. The strain field shows where shear concentrates as the layers deform. Compare the views at the same shortening shown above each frame.
+
 ![Synthetic reflections in a model of the Nankai accretionary wedge](nankai-reflections.gif)
 
 This animation shows synthetic reflections from a discrete element model of the Nankai accretionary wedge (run 25c). I use the modeled deformation to estimate seismic properties and examine which structures remain visible in the reflection image. A question I am pursuing is how grain fragmentation changes the seismic expression of a fault zone.
@@ -57,4 +65,5 @@ In this PolyDEM direct-shear model, 135 parent grains are represented by 16,867 
 How much water vapor can pass through an ice fracture and escape to feed a plume? I am designing a comparison of smooth and rough fracture walls under matched flow and thermal conditions. I want to test where ice accumulates along the walls and how much vapor reaches the outlet.
 
 [ORCID](https://orcid.org/0000-0003-1888-5241)
+
 

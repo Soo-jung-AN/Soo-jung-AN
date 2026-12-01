@@ -1,16 +1,33 @@
-## Hi there 👋
+# Soojung An
 
-<!--
-**Soo-jung-AN/Soo-jung-AN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a computational geophysicist with a Ph.D. from Kangwon National University. I study how rocks deform and how fluids move through fractures and pores. Much of my work starts with the motion of individual grains. I use those displacements to map strain, reconstruct fault geometry, and ask which structures a seismic survey might detect.
 
-Here are some ideas to get you started:
+## From a deforming wedge to a seismic reflection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Synthetic reflections in a model of the Nankai accretionary wedge](nankai-reflections.gif)
+
+This animation shows synthetic reflections from a discrete element model of the Nankai accretionary wedge (run 25c). I use the modeled deformation to estimate seismic properties and examine which structures remain visible in the reflection image. A question I am pursuing is how grain fragmentation changes the seismic expression of a fault zone.
+
+## How Mercury’s crust accommodates contraction
+
+![Cross section through a numerical model of contraction on Mercury](mercury-shortening.gif)
+
+As Mercury cools, its crust must accommodate shortening. This cross section follows deformation through a coupled contraction model. I am interested in where shortening localizes at depth and how the resulting fault is expressed at the surface.
+
+## Fluid injection and phase change
+
+![Density evolution in an earlier nozzle-flow calculation](nozzle-density.gif)
+
+An earlier nozzle-flow calculation shows how density evolves across a section of the flow. My current three-dimensional CO₂–water models follow pressure and temperature as fluid leaves the nozzle and enters a pore network. I examine how reservoir pressure and mineral wettability influence the phase state of the injected CO₂.
+
+## Fault mechanics and strain analysis
+
+I developed a particle-wise finite element method to map strain from particle displacements. In extensional basin models, weaker crust favored low-angle listric faults, while stronger crust favored high-angle planar faults. I also study how fragmentation reduces grain size during shear.
+
+[Particle-wise strain analysis (2023)](https://doi.org/10.1029/2023EA002984) · [Crustal strength and fault architecture (2026)](https://doi.org/10.1038/s43247-026-03411-4) · [3D strain example](https://github.com/Soo-jung-AN/3D_IG-FEM) · [Contact-based seismic velocities](https://github.com/Soo-jung-AN/HM_DEM)
+
+## Fractures feeding the plumes of Enceladus
+
+How much water vapor can pass through an ice fracture and escape to feed a plume? I am designing a comparison of smooth and rough fracture walls under matched flow and thermal conditions. I want to test where ice accumulates along the walls and how much vapor reaches the outlet.
+
+[ORCID](https://orcid.org/0000-0003-1888-5241)

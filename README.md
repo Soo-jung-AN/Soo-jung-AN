@@ -16,6 +16,10 @@ As Mercury cools, its crust must accommodate shortening. This three-dimensional 
 
 ## Fluid injection and phase change
 
+![Injected CO₂ advancing through the nozzle and pore network](co2-injection.gif)
+
+These two sections follow the same injection into a water-wet pore network initially at 5 MPa. The longitudinal section follows the nozzle axis direction. The transverse section cuts across the jet 5 µm beyond the nozzle exit. Color tracks the volume fraction of injected CO₂ using the model’s origin tracer.
+
 ![CO₂ bubbles beneath water-wet and CO₂-wet walls, viewed from below](co2-wettability-3d.gif)
 
 At 3 MPa and 353.15 K, a CO₂ bubble stays compact beneath the water-wet wall and spreads along the CO₂-wet wall. The animation follows the same 100,000 model steps in both captive-bubble simulations. The teal surface marks a CO₂ volume fraction of 0.5. My current three-dimensional CO₂–water models follow pressure and temperature as fluid leaves the nozzle and enters a pore network. I examine how reservoir pressure and mineral wettability influence the phase state of the injected CO₂.
@@ -25,6 +29,12 @@ At 3 MPa and 353.15 K, a CO₂ bubble stays compact beneath the water-wet wall a
 I developed a particle-wise finite element method to map strain from particle displacements. In extensional basin models, weaker crust favored low-angle listric faults, while stronger crust favored high-angle planar faults. I also study how fragmentation reduces grain size during shear.
 
 [Particle-wise strain analysis (2023)](https://doi.org/10.1029/2023EA002984) · [Crustal strength and fault architecture (2026)](https://doi.org/10.1038/s43247-026-03411-4) · [3D strain example](https://github.com/Soo-jung-AN/3D_IG-FEM) · [Contact-based seismic velocities](https://github.com/Soo-jung-AN/HM_DEM)
+
+## Grain fragmentation in fault gouge
+
+![Oblique view of fractured grains in the direct-shear gouge model](fault-gouge-fragmentation.gif)
+
+In this PolyDEM direct-shear model, 135 parent grains are represented by 16,867 bonded subgrains. The sequence runs from the initial packing to 3.50 mm shear displacement, ending at a normal stress of 39.9 MPa. Color records the fraction of each subgrain’s initial bonds that have broken. The view repeats the periodic cell three times along the shear direction and exaggerates the thickness of the single extruded layer by a factor of 12.5.
 
 ## Fractures feeding the plumes of Enceladus
 
